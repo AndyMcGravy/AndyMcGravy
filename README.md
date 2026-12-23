@@ -1,4 +1,4 @@
-- 👋 Hello, I’m &/Ampersand/@AndyMcGravy! I am a current InfoSec/Net Student.
+- 👋 Hello, I’m &/Ampersand/@AndyMcGravy! I am a IT Support Speciliast.
 - 👀 I’m interested in cybersecurity, web dev, and Linux.
 - 🌱 I’m currently learning how to WebHost in a project. I'm also running different Linux distros by the month (exploring!)
 - 📫 How to reach me: ampersand.67 on Signal
